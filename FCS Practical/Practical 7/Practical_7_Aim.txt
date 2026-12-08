@@ -1,0 +1,11 @@
+AIM
+To understand version control with Git and perform repository initialization, staging, committing, modification tracking, and commit-history inspection.
+
+CONCEPTS USED
+1. Distributed version control
+2. Working directory, staging area, and commits
+3. Git history and change inspection
+
+Name: Ruchika Thakur
+Roll no: 2610990243
+Group no.:10

@@ -1,0 +1,8 @@
+Linux commands used in the IaaS cloud VM activity
+
+pwd — display current directory
+ls — list files and folders
+mkdir cloudlab — create a directory named cloudlab
+cd cloudlab — enter the directory
+echo "Hello Cloud" > test.txt — create test.txt containing Hello Cloud
+cat test.txt — display the file contents

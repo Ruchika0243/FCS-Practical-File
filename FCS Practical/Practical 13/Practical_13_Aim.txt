@@ -1,0 +1,11 @@
+AIM
+To analyze computer-system performance by monitoring CPU utilization, memory usage, disk activity, and running processes using Linux system-monitoring commands such as top, htop, vmstat, iostat, and free.
+
+CONCEPTS USED
+1. CPU and process monitoring
+2. Memory and swap utilization
+3. Disk I/O and system performance statistics
+
+Name: Ruchika Thakur
+Roll no: 2610990243
+Group no.:10

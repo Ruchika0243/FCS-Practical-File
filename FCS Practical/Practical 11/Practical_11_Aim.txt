@@ -1,0 +1,11 @@
+AIM
+To create and configure a cloud-based virtual machine and perform basic Linux operations on it.
+
+CONCEPTS USED
+1. Cloud virtual machines
+2. Google Compute Engine
+3. Linux terminal operations on a remote VM
+
+Name: Ruchika Thakur
+Roll no: 2610990243
+Group no.:10

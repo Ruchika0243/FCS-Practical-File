@@ -1,0 +1,11 @@
+AIM
+To use Linux user and system status commands—including su, sudo, man, help, history, who, whoami, id, uname, uptime, free, tty, cal, date, hostname, reboot, and clear—to inspect users, sessions, system resources, and system status.
+
+CONCEPTS USED
+1. Linux users, privileges, and sessions
+2. System and resource monitoring
+3. Manual pages, shell help, and command history
+
+Name: Ruchika Thakur
+Roll no: 2610990243
+Group no.:10

@@ -1,0 +1,12 @@
+Linux commands used on the cloud-based Ubuntu VM
+
+pwd — display current directory
+ls — list files and folders
+mkdir cloudlab — create a directory
+cd cloudlab — enter the directory
+echo "Hello Cloud" > test.txt — create a text file
+cat test.txt — display file contents
+whoami — display current user
+free -h — display memory usage
+df -h — display disk space usage
+uname -a — display Linux system information

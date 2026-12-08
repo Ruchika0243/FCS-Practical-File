@@ -1,0 +1,7 @@
+Linux system-monitoring commands
+
+top — display running processes and CPU/memory usage
+htop — interactive process and resource monitor
+vmstat — display processes, memory, paging, I/O, and CPU statistics
+iostat — display CPU and disk I/O statistics
+free -h — display memory and swap usage

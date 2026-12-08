@@ -1,0 +1,11 @@
+AIM
+To navigate and manage the Linux filesystem using directory-oriented commands such as cd, pwd, mkdir, and rmdir, including their options and path-handling features.
+
+CONCEPTS USED
+1. Current working directory and path navigation
+2. Directory creation and removal
+3. Absolute, relative, and symbolic-link paths
+
+Name: Ruchika Thakur
+Roll no: 2610990243
+Group no.:10

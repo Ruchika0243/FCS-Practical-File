@@ -1,0 +1,18 @@
+Git and GitHub commands: remote repository workflow
+
+git init — initialize a local repository
+git status — check working-tree and staging status
+git add <file> — stage a selected file
+git add . — stage all changes
+git commit -m "message" — save staged changes in history
+git diff — show differences in working files
+git log — show commit history
+git log --oneline — show compact commit history
+git remote add origin <repository-url> — connect local repository to GitHub remote named origin
+git remote -v — display configured remotes
+git push -u origin main — publish local main branch and set upstream tracking
+git clone <repository-url> — copy a remote repository locally
+git fetch origin — download remote updates without merging
+git pull origin main — fetch and merge remote changes into the current branch
+
+Replace <repository-url> with the repository URL provided by GitHub.

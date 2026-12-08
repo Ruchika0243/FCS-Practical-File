@@ -1,0 +1,11 @@
+AIM
+To build command-line proficiency in Linux by navigating the filesystem, managing files, viewing text, and locating commands and their documentation using ls, cd, cp, mv, rm, cat, less, whereis, and whatis.
+
+CONCEPTS USED
+1. Linux filesystem hierarchy and paths
+2. File operations and text viewing
+3. Command lookup and manual documentation
+
+Name: Ruchika Thakur
+Roll no: 2610990243
+Group no.:10

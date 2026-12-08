@@ -1,0 +1,11 @@
+AIM
+To create and manage Linux processes using fork(), exec(), and wait(), and study parent–child relationships, process IDs, synchronization, and process lifecycle behaviour.
+
+CONCEPTS USED
+1. Process creation with fork()
+2. Process replacement with exec()
+3. Parent–child synchronization with wait()
+
+Name: Ruchika Thakur
+Roll no: 2610990243
+Group no.:10

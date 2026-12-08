@@ -1,0 +1,22 @@
+Linux CLI commands for navigation, file operations, viewing, and help
+
+pwd — print current working directory
+ls — list files and directories
+ls -l — detailed listing
+ls -la — include hidden files and details
+cd /tmp — move to /tmp
+cd ~ — move to home directory
+mkdir -p ~/cli_lab/notes ~/cli_lab/data — create directory structure
+touch notes/day1.txt notes/day2.txt data/dataset1.csv — create files
+cp SOURCE DESTINATION — copy files
+mv SOURCE DESTINATION — move or rename files
+rm FILE — remove a file
+rmdir DIRECTORY — remove an empty directory
+cat FILE — display complete file contents
+less FILE — view file contents page by page
+head FILE — display the beginning of a file
+tail FILE — display the end of a file
+man COMMAND — open manual page
+whatis COMMAND — display one-line description
+info COMMAND — open info documentation
+COMMAND --help — display command-line options

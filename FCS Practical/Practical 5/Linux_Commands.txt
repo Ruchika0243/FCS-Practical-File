@@ -1,0 +1,10 @@
+Linux process-management and compilation commands
+
+gcc -Wall Practical_5.c -o fork_demo — compile the fork example
+./fork_demo — run the fork example
+gcc -Wall Practical_5_exec.c -o exec_demo — compile the exec example
+./exec_demo — run the exec example
+gcc -Wall Practical_5_wait.c -o wait_demo — compile the wait example
+./wait_demo — run the wait example
+ps — display process status
+pstree — display the process tree

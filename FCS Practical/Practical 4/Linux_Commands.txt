@@ -1,0 +1,19 @@
+Linux user and system status commands
+
+su — switch user account
+sudo COMMAND — run a command with elevated privileges
+man COMMAND — open a command manual
+help BUILTIN — display Bash built-in help
+history — show command history
+who — show logged-in users
+whoami — show current effective username
+id — show user and group IDs
+uname -a — display system information
+uptime — show system uptime and load averages
+free -h — show memory usage in readable units
+tty — show terminal name
+cal — display calendar
+date — display system date and time
+hostname — display system hostname
+reboot — restart the system (only when appropriate and authorized)
+clear — clear the terminal screen

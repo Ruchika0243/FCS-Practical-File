@@ -1,0 +1,11 @@
+AIM
+To install, configure, and customize Linux in a VirtualBox virtual machine; understand the GCC compiler and the stages of compiling and executing C programs; and automate multi-file program compilation using a Makefile.
+
+CONCEPTS USED
+1. Linux installation and virtual machines
+2. GCC compilation stages and execution
+3. Makefiles and build automation
+
+Name: Ruchika Thakur
+Roll no: 2610990243
+Group no.:10

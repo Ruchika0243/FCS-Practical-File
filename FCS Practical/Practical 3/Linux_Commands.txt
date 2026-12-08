@@ -1,0 +1,14 @@
+Directory-oriented Linux commands
+
+pwd — print current directory
+pwd -L — show logical path
+pwd -P — resolve symbolic links and show physical path
+cd DIRECTORY — change directory
+cd ~ — go to home directory
+cd .. — move to parent directory
+cd - — return to previous directory
+cd / — go to root directory
+mkdir DIRECTORY — create a directory
+mkdir -pm 755 app/build/logs/2026 — create nested directories and set permissions
+rmdir DIRECTORY — remove an empty directory
+rmdir -pv grandparent/parent/nested — remove empty nested directories and report actions

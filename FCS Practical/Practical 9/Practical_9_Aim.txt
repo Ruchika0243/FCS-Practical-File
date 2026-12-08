@@ -1,0 +1,11 @@
+AIM
+To create and manage a GitHub repository and synchronize local and remote repositories using Git commands.
+
+CONCEPTS USED
+1. Remote repositories and origin
+2. Push, pull, fetch, and clone
+3. Local–remote synchronization
+
+Name: Ruchika Thakur
+Roll no: 2610990243
+Group no.:10

@@ -1,0 +1,12 @@
+Linux commands used for basic operations inside the Ubuntu virtual machine
+
+pwd — check the current directory
+ls — display files and folders
+mkdir lab — create a directory
+cd lab — enter the directory
+touch test.txt — create a file
+cat test.txt — display file contents
+whoami — display current user
+free -h — check memory usage
+df -h — check disk space
+uname -a — display Linux version and system information

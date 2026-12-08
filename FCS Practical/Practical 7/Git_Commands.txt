@@ -1,0 +1,25 @@
+Git commands: local version-control workflow
+
+sudo apt update — refresh package list (Ubuntu/Debian)
+sudo apt install git -y — install Git on Ubuntu/Debian
+sudo dnf install git -y — install Git on Fedora/RHEL
+brew install git — install Git with Homebrew on macOS
+git --version — show installed Git version
+git config --global user.name "Your Name" — set commit author name
+git config --global user.email "your.email@example.com" — set commit email
+git config --global init.defaultBranch main — set default branch name
+git config --list — view Git configuration
+mkdir ~/git_demo — create project folder
+cd ~/git_demo — enter project folder
+git init — initialize repository
+echo "# Git Fundamentals Demo" > README.md — create README file
+echo "console.log('Hello Git');" > app.js — create sample file
+git status — view working-tree status
+git add README.md — stage one file
+git add . — stage all changes
+git commit -m "Initial commit: Add README.md and app.js" — create commit
+echo "This lab covers basic Git operations." >> README.md — append text
+git diff — inspect unstaged changes
+git log — view commit history
+git log --oneline — compact history
+git log --stat — history with change statistics

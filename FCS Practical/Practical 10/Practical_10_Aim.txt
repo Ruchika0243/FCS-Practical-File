@@ -1,0 +1,11 @@
+AIM
+To understand cloud-computing service models—IaaS, PaaS, and SaaS—and perform a simple cloud-based practical activity.
+
+CONCEPTS USED
+1. Cloud computing
+2. IaaS, PaaS, and SaaS service models
+3. Cloud-hosted applications and virtual machines
+
+Name: Ruchika Thakur
+Roll no: 2610990243
+Group no.:10

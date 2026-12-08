@@ -1,0 +1,14 @@
+GCC / Makefile commands (from the GCC and Makefile section)
+
+gcc --version — display the installed GCC version
+sudo apt update — refresh the package list
+sudo apt install build-essential — install GCC, G++, and make utilities
+gcc -Wall hello.c -o hello — compile a C source file with warnings enabled
+./hello — execute the compiled program
+gcc -o test.exe main.o add.o sub.o mul.o — link object files into an executable
+gcc -c main.c — compile main.c into an object file
+gcc -c add.c — compile add.c into an object file
+gcc -c sub.c — compile sub.c into an object file
+gcc -c mul.c — compile mul.c into an object file
+make — run the Makefile build rules
+rm *.o *.exe — remove generated object and executable files (clean-up step; normalized spacing from the manual's rm*. O *.exe).

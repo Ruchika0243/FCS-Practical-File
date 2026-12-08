@@ -1,0 +1,18 @@
+Linux commands: navigation, file management, viewing, and command lookup
+
+pwd — print the current working directory
+ls — list directory contents
+ls -l — show detailed listing
+ls -a — include hidden files
+cd /tmp — change to /tmp
+cd ~ — return to the home directory
+mkdir -p ~/cli_lab/notes ~/cli_lab/data — create nested folders
+touch notes/day1.txt notes/day2.txt data/dataset1.csv — create empty files
+cp SOURCE DESTINATION — copy files or directories
+mv SOURCE DESTINATION — move or rename files
+rm FILE — remove a file
+rm -r DIRECTORY — remove a directory and its contents
+cat FILE — display file contents
+less FILE — view a file page by page
+whereis -b gcc — locate binary files for gcc
+whatis cp mv rm — show brief command descriptions

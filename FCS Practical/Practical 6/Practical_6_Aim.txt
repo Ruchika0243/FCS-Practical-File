@@ -1,0 +1,11 @@
+AIM
+To understand Linux memory management using free and vmstat, and C memory-allocation mechanisms such as malloc(), brk(), sbrk(), and mmap(); analyze virtual and physical memory usage.
+
+CONCEPTS USED
+1. Virtual memory, paging, and page faults
+2. Heap allocation with malloc(), brk(), and sbrk()
+3. Memory mapping with mmap() and RSS/VIRT
+
+Name: Ruchika Thakur
+Roll no: 2610990243
+Group no.:10

@@ -1,0 +1,11 @@
+AIM
+To understand virtualization by creating and using a virtual machine in a virtualization environment such as Oracle VirtualBox.
+
+CONCEPTS USED
+1. Virtualization and hypervisors
+2. Virtual machines and guest operating systems
+3. VirtualBox configuration and Ubuntu installation
+
+Name: Ruchika Thakur
+Roll no: 2610990243
+Group no.:10

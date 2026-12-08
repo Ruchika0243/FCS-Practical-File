@@ -1,0 +1,11 @@
+AIM
+To perform basic Linux command-line operations for directory navigation, file management, file viewing, and command-line help.
+
+CONCEPTS USED
+1. Linux directory navigation
+2. File and directory management
+3. Text-file viewing and command help
+
+Name: Ruchika Thakur
+Roll no: 2610990243
+Group no.:10
